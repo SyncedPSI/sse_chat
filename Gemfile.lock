@@ -268,7 +268,7 @@ GEM
       rubocop (>= 1.72)
       rubocop-performance (>= 1.24)
       rubocop-rails (>= 2.30)
-    ruby-openai (7.4.0)
+    ruby-openai (8.1.0)
       event_stream_parser (>= 0.3.0, < 2.0.0)
       faraday (>= 1)
       faraday-multipart (>= 1)
@@ -343,7 +343,7 @@ DEPENDENCIES
   rails (~> 7.2.2, >= 7.2.2.1)
   redis (>= 4.0.1)
   rubocop-rails-omakase
-  ruby-openai (~> 7.4)
+  ruby-openai (~> 8.1)
   selenium-webdriver
   sprockets-rails
   stimulus-rails
