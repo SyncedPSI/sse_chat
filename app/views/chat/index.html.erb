@@ -1,0 +1,22 @@
+<!-- app/views/chat/index.html.erb -->
+<div class="container">
+  <div id="chat-box" class="mt-5" style="height: 800px; overflow-y: scroll; border: 1px solid #ccc; padding: 10px; margin-bottom: 20px;">
+    <% @messages.each do |message| %>
+      <div class="message <%= message.role %>">
+        <strong><%= message.role.capitalize %>:</strong>
+        <%= message.content %>
+      </div>
+    <% end %>
+  </div>
+
+  <%= form_with url: chat_index_path, id: "chat-form" do |form| %>
+    <%= form.text_field :content, 
+          placeholder: "输入你的消息...", 
+          style: "width: 80%; padding: 10px;" %>
+    <%= form.submit "发送", 
+          class: "btn btn-primary", 
+          style: "padding: 10px 20px;" %>
+  <% end %>
+</div>
+
+<%= javascript_include_tag "chat" %>
